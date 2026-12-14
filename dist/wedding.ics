@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Amurtha Kumar and Vaishnavi//Wedding Invitation//EN
+BEGIN:VEVENT
+UID:amurtha-vaishnavi-maapilai-azhaippu@wedding.local
+DTSTAMP:20261212T000000Z
+DTSTART:20270310T123000Z
+DTEND:20270310T153000Z
+SUMMARY:G. AMURTHA KUMAR & G. VAISHNAVI — Maapilai Azhaippu
+LOCATION:Sri Vimalambigai Thirumana Mahal\, Sannathi St\, Thirukadaiyur\, Tamil Nadu 609311
+END:VEVENT
+BEGIN:VEVENT
+UID:amurtha-vaishnavi-marriage@wedding.local
+DTSTAMP:20261212T000000Z
+DTSTART:20270311T030000Z
+DTEND:20270311T043000Z
+SUMMARY:G. AMURTHA KUMAR & G. VAISHNAVI — Marriage
+LOCATION:Sri Vimalambigai Thirumana Mahal\, Sannathi St\, Thirukadaiyur\, Tamil Nadu 609311
+END:VEVENT
+END:VCALENDAR
